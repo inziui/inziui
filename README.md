@@ -1,27 +1,23 @@
-# Hi, I'm Inzamam Ali
+# Inzamam Ali
 
-B.Tech Computer Science student interested in **deep learning, computer vision and AI automation**.
+**Python Developer · Deep Learning · Local AI · ESP32**
 
-I enjoy understanding how models work, testing ideas locally, and turning them into small, usable applications.
+I'm interested in building AI systems that work beyond the notebook — from running language models locally to connecting intelligent software with real-world devices.
 
-## What I'm working on
+## Areas of focus
 
-| Area | Focus |
-| --- | --- |
-| Deep learning | Neural networks, CNNs, vision transformers and model evaluation |
-| Computer vision | Image classification and comparing model architectures |
-| AI automation | Local LLMs, tool calling and structured task execution |
-| Applied projects | Natural-language CAD workflows and ESP32 prototypes |
+| | |
+| :--- | :--- |
+| **Deep Learning** | Neural networks, model architectures and applied machine learning |
+| **Local LLMs** | On-device inference, lightweight models and tool-calling workflows |
+| **ESP32 & Embedded Systems** | Connected devices, hardware experimentation and software–hardware integration |
 
-## Tools & technologies
+## Technical focus
 
-**Languages:** Python, C++, JavaScript  
-**AI & ML:** Machine learning, deep learning, computer vision, local LLMs  
-**Development:** Git, GitHub, APIs, React  
-**Hardware:** ESP32, MicroPython
+- **Programming language:** Python
+- **AI:** Deep learning, local LLMs and intelligent automation
+- **Hardware:** ESP32 and edge computing
 
-## Let's connect
+My goal is to develop efficient, practical AI systems that make the most of the hardware they run on.
 
-[LinkedIn](https://www.linkedin.com/in/inzamam-ali-123207281/)
-
-I use this GitHub to document projects, experiments, and what I'm learning along the way.
+[Connect on LinkedIn](https://www.linkedin.com/in/inzamam-ali-123207281/)
